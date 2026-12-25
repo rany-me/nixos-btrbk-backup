@@ -66,8 +66,8 @@ that accepts it when `received_uuid` matches the stream.
 
 ## Working here
 
-`nix develop` brings Go, `gopls` and `nil`. `nix fmt` formats Nix and Go;
-`nix flake check` checks the formatting and, on Linux, builds the tools.
+`nix develop` opens the dev shell. `nix fmt` formats Nix and Go; `nix flake check`
+checks the formatting and, on Linux, builds the tools.
 
 After a Go dependency update (`go mod tidy`), set `vendorHash` in
 [package.nix](package.nix) to `lib.fakeHash`, build on Linux and copy the hash
