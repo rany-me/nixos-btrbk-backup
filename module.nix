@@ -126,8 +126,6 @@ let
     '';
   };
   btrbkMbuffer = if windowed then gatedMbuffer else pkgs.mbuffer;
-  # The confined receiver publishes a read-only snapshot of each staged
-  # receive, which upstream btrbk rejects as a target for a full send.
   backupBtrbk = (pkgs.btrbk.override { mbuffer = btrbkMbuffer; }).overrideAttrs (old: {
     patches = (old.patches or [ ]) ++ [
       ./patches/btrbk-accept-published-full-receive-snapshots.patch
@@ -478,7 +476,7 @@ in
       };
       receiveLimits = {
         memoryBytes = intOption types.ints.positive (1024 * 1024 * 1024) "Memory one receive may use.";
-        # Count Go runtime threads as well as btrfs and transfer-window processes.
+        # Go runtime threads, btrfs and the transfer window's processes all count.
         tasks = intOption types.ints.positive 64 "Tasks one receive may run.";
         wallSeconds = intOption types.ints.positive (
           30 * 24 * 60 * 60

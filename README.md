@@ -54,8 +54,8 @@ privileges.
 
 A host with an entry in `transferWindows` sends, receives and relays only while
 that program exits 0. Transfers pause when the window closes, even mid-stream,
-and resume when it opens: a long send can't just start inside a window, it has to
-stop at the edge too, which matters where traffic outside it is billed per GB.
+and resume when it opens, for links where traffic outside the window is billed
+per GB.
 
 ## btrbk
 
