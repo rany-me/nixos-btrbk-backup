@@ -1,4 +1,4 @@
-module github.com/rany-me/btrfs-backup
+module github.com/rany-me/nixos-btrbk-backup
 
 go 1.26.0
 

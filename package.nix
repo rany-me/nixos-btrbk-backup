@@ -5,7 +5,7 @@
 }:
 
 buildGoModule {
-  pname = "btrfs-backup-tools";
+  pname = "nixos-btrbk-backup";
   version = "unstable";
   src = lib.fileset.toSource {
     root = ./.;

@@ -1,4 +1,4 @@
-# btrfs-backup
+# nixos-btrbk-backup
 
 btrbk backups between NixOS hosts over SSH, with receivers that confine what a
 sender can do.
@@ -13,8 +13,8 @@ unit with memory, task and time limits, and prune their replicas themselves.
 
 ```nix
 {
-  inputs.btrfs-backup.url = "github:rany-me/btrfs-backup";
-  # nixosConfigurations.<host>.modules = [ inputs.btrfs-backup.nixosModules.default ];
+  inputs.nixos-btrbk-backup.url = "github:rany-me/nixos-btrbk-backup";
+  # nixosConfigurations.<host>.modules = [ inputs.nixos-btrbk-backup.nixosModules.default ];
 }
 ```
 

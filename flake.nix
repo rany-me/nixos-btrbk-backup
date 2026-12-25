@@ -39,12 +39,12 @@
       );
     in
     {
-      overlays.default = final: _: { btrfs-backup-tools = final.callPackage ./package.nix { }; };
+      overlays.default = final: _: { nixos-btrbk-backup = final.callPackage ./package.nix { }; };
       nixosModules.default = ./module.nix;
 
       packages = forSystems linuxSystems (pkgs: rec {
-        btrfs-backup-tools = pkgs.callPackage ./package.nix { };
-        default = btrfs-backup-tools;
+        nixos-btrbk-backup = pkgs.callPackage ./package.nix { };
+        default = nixos-btrbk-backup;
       });
 
       devShells = forSystems systems (pkgs: {

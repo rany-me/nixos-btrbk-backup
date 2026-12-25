@@ -8,7 +8,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/rany-me/btrfs-backup/internal/process"
+	"github.com/rany-me/nixos-btrbk-backup/internal/process"
 )
 
 type Limits struct {

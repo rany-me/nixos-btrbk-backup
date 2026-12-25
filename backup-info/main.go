@@ -12,8 +12,8 @@ import (
 	"strings"
 	"syscall"
 
-	"github.com/rany-me/btrfs-backup/internal/backup"
-	"github.com/rany-me/btrfs-backup/internal/process"
+	"github.com/rany-me/nixos-btrbk-backup/internal/backup"
+	"github.com/rany-me/nixos-btrbk-backup/internal/process"
 )
 
 // query validates a metadata command and returns it with a clean path and the

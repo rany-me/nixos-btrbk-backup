@@ -16,8 +16,8 @@ import (
 	"time"
 
 	"github.com/google/shlex"
-	"github.com/rany-me/btrfs-backup/internal/backup"
-	"github.com/rany-me/btrfs-backup/internal/process"
+	"github.com/rany-me/nixos-btrbk-backup/internal/backup"
+	"github.com/rany-me/nixos-btrbk-backup/internal/process"
 	"golang.org/x/sys/unix"
 )
 
