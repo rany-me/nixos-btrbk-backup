@@ -10,8 +10,8 @@ import (
 	"sort"
 	"time"
 
-	"github.com/rany-me/nixos-btrbk-backup/internal/backup"
-	"github.com/rany-me/nixos-btrbk-backup/internal/process"
+	"github.com/rany-me/nixos-btrbk/internal/backup"
+	"github.com/rany-me/nixos-btrbk/internal/process"
 	"golang.org/x/sys/unix"
 )
 
